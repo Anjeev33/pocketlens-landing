@@ -15,6 +15,19 @@ subscriptions they'd forgotten they were paying for. PocketLens automates
 that discovery so you don't have to comb through months of statements
 yourself.
 
+## Your report, explained in plain language
+
+Every PocketLens report will be narrated by Claude: your categorised
+spending, the money leaks quietly costing you each month, budget gaps,
+and a savings projection — all written out in plain English, not
+spreadsheet jargon. This is what we're building toward launch, so
+there's nothing to upload today, but it's the core of what you'll get
+when PocketLens opens up.
+
+> ⚠️ Pre-launch teaser only. The AI summary feature exists in the
+> backend (Sprint 2) but is not live for users yet — do not imply it can
+> be tried today.
+
 ## Who it's for
 
 Built for Australian households juggling a mortgage, a side hustle of
